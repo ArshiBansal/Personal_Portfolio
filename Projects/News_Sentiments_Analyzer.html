@@ -11,7 +11,7 @@
     <meta name="theme-color" content="#fafafa" />
     <link
       rel="canonical"
-      href="https://arshibansal.github.io/Personal_Portfolio/Projects/News_Setiments_Analyzer.html"
+      href="https://arshibansal.github.io/Personal_Portfolio/Projects/News_Sentiments_Analyzer.html"
     />
     <meta property="og:type" content="article" />
     <meta
@@ -20,7 +20,7 @@
     />
     <meta
       property="og:url"
-      content="https://arshibansal.github.io/Personal_Portfolio/Projects/News_Setiments_Analyzer.html"
+      content="https://arshibansal.github.io/Personal_Portfolio/Projects/News_Sentiments_Analyzer.html"
     />
     <meta
       property="og:image"
@@ -95,10 +95,11 @@
           </h1>
 
           <p class="hero-description reveal">
-            A real-time financial news platform that aggregates live RSS and
-            Atom feeds, scores sentiment with VADER, classifies narratives, and
-            presents an interactive market-mood view through a Streamlit
-            dashboard.
+            A real-time financial news platform that aggregates live RSS,
+            Atom, Reddit, and HackerNews feeds from 37+ sources, scores
+            sentiment with VADER, extracts entities with spaCy NER, removes
+            duplicates with fuzzy matching, and presents an interactive
+            market-mood view through a Streamlit dashboard.
           </p>
 
           <div class="hero-meta reveal">
@@ -215,8 +216,9 @@
             </div>
             <h3>RSS / Atom Feeds</h3>
             <p>
-              Live headlines from CoinDesk, CoinTelegraph and Yahoo Finance form
-              the continuous input stream.
+              Live headlines from 37+ sources including CoinDesk, CoinTelegraph,
+              Yahoo Finance, Reddit, HackerNews, Bloomberg, Reuters, CNBC,
+              and more form the continuous input stream.
             </p>
           </article>
 
@@ -259,8 +261,8 @@
         <div class="metrics-grid">
           <div class="metric-card">
             <span class="metric-label">SOURCES</span>
-            <strong class="data-value" data-count="3">0</strong>
-            <small>CoinDesk · CoinTelegraph · Yahoo</small>
+            <strong class="data-value" data-count="37">0</strong>
+            <small>37+ RSS, Reddit &amp; HackerNews</small>
           </div>
           <div class="metric-card">
             <span class="metric-label">ENGINE</span>
@@ -268,9 +270,14 @@
             <small>lexicon-based sentiment</small>
           </div>
           <div class="metric-card">
-            <span class="metric-label">API KEYS</span>
-            <strong class="data-value" data-count="0">0</strong>
-            <small>fully self-contained</small>
+            <span class="metric-label">ENTITIES</span>
+            <strong>spaCy NER</strong>
+            <small>org, person, product, event</small>
+          </div>
+          <div class="metric-card">
+            <span class="metric-label">DEDUP</span>
+            <strong>rapidfuzz</strong>
+            <small>fuzzy cross-source matching</small>
           </div>
         </div>
       </div>
@@ -292,8 +299,8 @@
         <div class="architecture-node">
           <span class="architecture-index">01</span>
           <i class="fa-solid fa-rss"></i>
-          <h3>RSS / Atom Feeds</h3>
-          <p>Live financial and crypto headlines enter the pipeline.</p>
+          <h3>RSS / Atom + Social</h3>
+          <p>37+ live feeds including Reddit and HackerNews enter the pipeline.</p>
         </div>
         <div class="architecture-connector"><span></span></div>
         <div class="architecture-node">
@@ -306,15 +313,15 @@
         <div class="architecture-node">
           <span class="architecture-index">03</span>
           <i class="fa-solid fa-brain"></i>
-          <h3>VADER Scoring</h3>
-          <p>Positive, negative, neutral and compound scores are generated.</p>
+          <h3>Enrich &amp; Score</h3>
+          <p>VADER sentiment, spaCy NER entities, language detection and fuzzy deduplication.</p>
         </div>
         <div class="architecture-connector"><span></span></div>
         <div class="architecture-node">
           <span class="architecture-index">04</span>
           <i class="fa-solid fa-chart-line"></i>
           <h3>Dashboard</h3>
-          <p>Market mood, categories, filters and interactive exploration.</p>
+          <p>Market mood, categories, filters, feed health, OPML and interactive exploration.</p>
         </div>
       </div>
 
@@ -348,8 +355,9 @@
           <i class="fa-solid fa-shield-halved"></i>
           <h3>Robust Fetching</h3>
           <p>
-            Size limits, per-source error handling, deduplication and 15-minute
-            caching protect the pipeline from fragile feeds.
+            Size limits, per-source error handling, retry logic, deduplication,
+            feed health tracking and 15-minute caching protect the pipeline
+            from fragile feeds.
           </p>
         </article>
         <article class="engineering-card reveal">
@@ -358,7 +366,8 @@
           <h3>Readable Output</h3>
           <p>
             Sentiment badges, market-mood aggregation, search, filtering,
-            sorting and CSV export turn raw scores into an explorable interface.
+            sorting, CSV export, feed health, OPML and customizable columns
+            turn raw scores into an explorable interface.
           </p>
         </article>
       </div>
@@ -400,8 +409,9 @@
             <span>01</span>
             <strong>LIVE AGGREGATION</strong>
             <p>
-              Continuous retrieval of financial and crypto headlines from
-              multiple RSS and Atom sources with caching and size limits.
+              Continuous retrieval of financial and crypto headlines from 37+
+              RSS, Atom, Reddit and HackerNews sources with caching and size
+              limits.
             </p>
           </div>
           <div class="evaluation-item reveal">
@@ -414,6 +424,14 @@
           </div>
           <div class="evaluation-item reveal">
             <span>03</span>
+            <strong>ENTITY EXTRACTION</strong>
+            <p>
+              spaCy NER extracts organizations, people, locations, products
+              and events from each headline.
+            </p>
+          </div>
+          <div class="evaluation-item reveal">
+            <span>04</span>
             <strong>MARKET MOOD</strong>
             <p>
               Individual scores are aggregated into overall tone, average
@@ -421,7 +439,7 @@
             </p>
           </div>
           <div class="evaluation-item reveal">
-            <span>04</span>
+            <span>05</span>
             <strong>CATEGORY VIEWS</strong>
             <p>
               Headlines are organised into Bitcoin, DeFi, Regulation, NFTs,
@@ -429,12 +447,12 @@
             </p>
           </div>
           <div class="evaluation-item reveal">
-            <span>05</span>
+            <span>06</span>
             <strong>EXPLORATION</strong>
             <p>
               Search, timeframe, category, sentiment and source filters, plus
-              sorting and CSV export, support rapid inspection of the news
-              stream.
+              sorting, CSV export, feed health, OPML and customizable columns
+              support rapid inspection of the news stream.
             </p>
           </div>
         </div>
@@ -486,6 +504,22 @@
             store sentiment over time for trend analysis.
           </p>
         </article>
+        <article class="limitation-card reveal">
+          <span>05</span>
+          <h3>Translation Latency</h3>
+          <p>
+            Non-English articles are translated via free Google Translate, which
+            adds latency and may rate-limit under heavy load.
+          </p>
+        </article>
+        <article class="limitation-card reveal">
+          <span>06</span>
+          <h3>Entity Scope</h3>
+          <p>
+            Named entity recognition is English-centric; non-English articles
+            are translated first, so entities may be missed or misidentified.
+          </p>
+        </article>
       </div>
 
       <div class="story-highlight reveal">
@@ -511,17 +545,6 @@
         <div class="roadmap-item reveal">
           <div class="roadmap-index">01</div>
           <div>
-            <span>COVERAGE</span>
-            <h3>More news sources.</h3>
-            <p>
-              Expand feed coverage across equities, macro and additional crypto
-              outlets to improve narrative breadth.
-            </p>
-          </div>
-        </div>
-        <div class="roadmap-item reveal">
-          <div class="roadmap-index">02</div>
-          <div>
             <span>NLP</span>
             <h3>Domain-specific models.</h3>
             <p>
@@ -531,7 +554,7 @@
           </div>
         </div>
         <div class="roadmap-item reveal">
-          <div class="roadmap-index">03</div>
+          <div class="roadmap-index">02</div>
           <div>
             <span>HISTORY</span>
             <h3>Sentiment over time.</h3>
@@ -542,13 +565,24 @@
           </div>
         </div>
         <div class="roadmap-item reveal">
-          <div class="roadmap-index">04</div>
+          <div class="roadmap-index">03</div>
           <div>
             <span>ALERTS</span>
             <h3>Configurable signals.</h3>
             <p>
               Add threshold-based alerts, scheduled summaries and richer
               exportable sentiment reports.
+            </p>
+          </div>
+        </div>
+        <div class="roadmap-item reveal">
+          <div class="roadmap-index">04</div>
+          <div>
+            <span>INSIGHTS</span>
+            <h3>Correlation analysis.</h3>
+            <p>
+              Explore relationships between sentiment shifts and market
+              activity across time windows and asset classes.
             </p>
           </div>
         </div>
@@ -575,8 +609,8 @@
           <span>01</span>
           <strong>LIVE DATA</strong>
           <p>
-            External feeds change the engineering problem from static analysis
-            to continuous freshness and reliability.
+            37+ external feeds change the engineering problem from static
+            analysis to continuous freshness and reliability.
           </p>
         </div>
         <div class="takeaway-card reveal">
@@ -589,14 +623,23 @@
         </div>
         <div class="takeaway-card reveal">
           <span>03</span>
-          <strong>PRODUCT VIEW</strong>
+          <strong>ENTITIES</strong>
           <p>
-            Search, filters, mood aggregation and CSV export turn scores into
-            something people can actually use.
+            spaCy NER adds organizational and entity context that raw sentiment
+            scores cannot provide on their own.
           </p>
         </div>
         <div class="takeaway-card reveal">
           <span>04</span>
+          <strong>PRODUCT VIEW</strong>
+          <p>
+            Search, filters, mood aggregation, CSV export, feed health, OPML
+            and customizable columns turn scores into something people can
+            actually use.
+          </p>
+        </div>
+        <div class="takeaway-card reveal">
+          <span>05</span>
           <strong>CONSTRAINTS</strong>
           <p>
             No API keys and no database forced a clean, self-contained and
