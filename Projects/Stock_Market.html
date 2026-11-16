@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta
       name="description"
-      content="Equity forecasting with classical ML and deep learning, leakage-free features, chronological validation, and interactive visualizations."
+      content="Zephyr: modular equity forecasting dashboard with 10+ models, split-conformal prediction intervals, model persistence, backtesting, SHAP explainability, hyperparameter tuning, experiment registry, portfolio risk metrics, and scenario analysis."
     />
     <meta name="author" content="Arshi Bansal" />
     <meta name="theme-color" content="#fafafa" />
@@ -16,7 +16,7 @@
     <meta property="og:type" content="article" />
     <meta
       property="og:title"
-      content="Zephyr | Equity Forecasting Platform | Arshi Bansal"
+      content="Zephyr | Multi-Model Equity Forecasting Platform | Arshi Bansal"
     />
     <meta
       property="og:url"
@@ -24,22 +24,22 @@
     />
     <meta
       property="og:image"
-      content="https://arshibansal.github.io/Personal_Portfolio/assets/profile.jpg"
+      content="https://arshibansal.github.io/Personal_Portfolio/assets/project-visuals/equity-forecasting.png"
     />
     <meta
       property="og:description"
-      content="Equity forecasting with classical ML and deep learning, leakage-free features, chronological validation, and interactive visualizations."
+      content="Modular Streamlit dashboard for equity forecasting: baselines, tree models, LSTM/GRU, split-conformal intervals, backtesting, SHAP, tuning, experiment registry, portfolio risk, and scenario lab."
     />
     <meta name="twitter:card" content="summary_large_image" />
     <meta
       name="twitter:title"
-      content="Zephyr | Equity Forecasting Platform | Arshi Bansal"
+      content="Zephyr | Multi-Model Equity Forecasting Platform | Arshi Bansal"
     />
     <meta
       name="twitter:description"
-      content="Equity forecasting with classical ML and deep learning, leakage-free features, chronological validation, and interactive visualizations."
+      content="Modular Streamlit dashboard for equity forecasting: baselines, tree models, LSTM/GRU, split-conformal intervals, backtesting, SHAP, tuning, experiment registry, portfolio risk, and scenario lab."
     />
-    <title>Equity Forecasting with Machine Learning | Arshi Bansal</title>
+    <title>Zephyr — Multi-Model Equity Forecasting Platform | Arshi Bansal</title>
 
     <link rel="icon" href="../assets/favicon-normal.png" />
     <link rel="stylesheet" href="projectstyle.css" />
@@ -71,10 +71,11 @@
         <li><a href="#origin" class="nav-item">01</a></li>
         <li><a href="#data" class="nav-item">02</a></li>
         <li><a href="#approach" class="nav-item">03</a></li>
-        <li><a href="#insights" class="nav-item">04</a></li>
-        <li><a href="#limitations" class="nav-item">05</a></li>
-        <li><a href="#future" class="nav-item">06</a></li>
-        <li><a href="#takeaways" class="nav-item">07</a></li>
+        <li><a href="#dashboard" class="nav-item">04</a></li>
+        <li><a href="#insights" class="nav-item">05</a></li>
+        <li><a href="#limitations" class="nav-item">06</a></li>
+        <li><a href="#future" class="nav-item">07</a></li>
+        <li><a href="#takeaways" class="nav-item">08</a></li>
       </ul>
     </nav>
 
@@ -87,19 +88,15 @@
         </div>
 
         <div class="hero-main">
-          <div class="hero-eyebrow reveal">ZEPHYR — EQUITY FORECASTING PLATFORM</div>
+          <div class="hero-eyebrow reveal">ZEPHYR — MULTI-MODEL EQUITY FORECASTING PLATFORM</div>
 
           <h1 class="hero-title reveal">
-            Multiple models.
-            <span>One rigorous pipeline.</span>
+            Modular experiments.
+            <span>Honest evaluation.</span>
           </h1>
 
           <p class="hero-description reveal">
-            Zephyr is a Streamlit dashboard that runs classical machine learning
-            and deep learning models against chronological holdouts across a
-            universe of US, UK, European, and Australian equities — comparing
-            baselines, tree models, and LSTM / GRU networks on data they did not
-            train on.
+            Zephyr is a modular Streamlit dashboard that runs baselines, classical machine learning, and deep learning models against chronological holdouts across a curated universe of US, UK, European, and Australian equities. It adds split-conformal prediction intervals, model persistence, backtesting with costs and slippage, SHAP explainability, hyperparameter tuning, an experiment registry, a multi-ticker portfolio view with risk metrics, and a Scenario Lab for Monte Carlo, regime, and shock analysis.
           </p>
 
           <div class="hero-meta reveal">
@@ -113,11 +110,11 @@
             </div>
             <div class="hero-meta-item">
               <span class="meta-label">MODELS</span>
-              <strong>Baselines · XGBoost · LightGBM · LSTM · GRU</strong>
+              <strong>Baselines · Tree Models · LSTM/GRU · Prophet</strong>
             </div>
             <div class="hero-meta-item">
               <span class="meta-label">STACK</span>
-              <strong>Python · Streamlit · TensorFlow · yfinance</strong>
+              <strong>Python · Streamlit · Plotly · scikit-learn · TensorFlow · yfinance</strong>
             </div>
           </div>
         </div>
@@ -138,7 +135,7 @@
       </div>
 
       <div class="hero-bottom reveal">
-        <span>MODELS / VALIDATION / DASHBOARD</span>
+        <span>METHODS / VALIDATION / DASHBOARD</span>
         <a href="../index.html" class="portfolio-return">
           PORTFOLIO
           <i class="fa-solid fa-arrow-up-right-from-square"></i>
@@ -157,38 +154,29 @@
         <div>
           <span class="section-label">THE QUESTION</span>
           <h2 class="section-title">
-            Do machine learning and deep learning models improve short-horizon
-            stock forecasts over simple baselines?
+            Can rigorous, leakage-free comparison reveal whether model complexity improves short-horizon equity forecasts over simple baselines?
           </h2>
         </div>
       </div>
 
       <div class="story-content">
         <div class="story-lead reveal">
-          Most forecasting projects stop at a single model. Real insight comes
-          from disciplined comparison.
+          Most forecasting projects stop at a single model. Real insight comes from disciplined comparison under identical conditions.
         </div>
 
         <div class="story-copy reveal">
           <p>
-            Classical tree-based models, gradient boosting methods and recurrent
-            networks each capture different structures in price data. Without a
-            consistent evaluation framework it is impossible to know whether
-            added complexity actually improves forecasts.
+            Classical tree-based models, gradient boosting methods, structural regressors like Prophet, and recurrent networks each capture different structures in price data. Without a consistent evaluation framework it is impossible to know whether added complexity actually improves forecasts.
           </p>
           <p>
-            Zephyr was built to run multiple complementary models under the same
-            chronological conditions, measure them against strong naïve
-            baselines, and surface the results through an interactive dashboard.
+            Zephyr was built to run multiple complementary model families under the same chronological conditions, measure them against strong naïve baselines, and surface the results through an interactive dashboard with uncertainty quantification, backtesting, explainability, and scenario analysis.
           </p>
         </div>
 
         <div class="story-highlight reveal">
           <span class="highlight-mark">THESIS</span>
           <p>
-            A transparent, leakage-free multi-model pipeline reveals whether
-            model complexity delivers real gains over simple baselines on
-            short-horizon equity returns.
+            A transparent, modular, leakage-free multi-model pipeline with prediction intervals, backtesting, and scenario analysis reveals whether model complexity delivers real gains over simple baselines on short-horizon equity returns.
           </p>
         </div>
       </div>
@@ -201,15 +189,14 @@
         <div>
           <span class="section-label">DATA</span>
           <h2 class="section-title">
-            Market prices and carefully engineered technical features.
+            Market prices, engineered technical features, and a curated global universe.
           </h2>
         </div>
       </div>
 
       <div class="story-content">
         <div class="story-lead reveal">
-          The system focuses on high-quality price data and features that
-          respect the flow of time.
+          The system focuses on high-quality daily OHLCV data and features that respect the flow of time.
         </div>
 
         <div class="data-grid">
@@ -220,8 +207,7 @@
             </div>
             <h3>Price History</h3>
             <p>
-              Daily OHLCV data across US, UK, European, and Australian
-              listings forms the foundation of every experiment.
+              Daily OHLCV data across US, UK, European, and Australian listings forms the foundation of every experiment. Data fetched via yfinance from Yahoo Finance.
             </p>
           </article>
 
@@ -232,9 +218,7 @@
             </div>
             <h3>Technical Features</h3>
             <p>
-              Lagged returns, multiple moving averages, rolling volatility,
-              momentum and volume features — all constructed without future
-              information.
+              Returns and lags, moving averages (SMA/EMA), rolling volatility, momentum, candle shape (range, body, shadows), volume ratios, and longer-range high/low distances — all constructed without future information.
             </p>
           </article>
 
@@ -245,8 +229,18 @@
             </div>
             <h3>No Leakage Design</h3>
             <p>
-              Every feature uses only data available at prediction time. Targets
-              are strictly shifted to prevent look-ahead bias.
+              Every feature uses only data available at prediction time. Targets are strictly shifted forward by the selected horizon (1/3/5 trading days) to prevent look-ahead bias. A horizon-sized gap separates train and test partitions.
+            </p>
+          </article>
+
+          <article class="data-card reveal">
+            <span class="data-index">04</span>
+            <div class="data-icon">
+              <i class="fa-solid fa-globe"></i>
+            </div>
+            <h3>Curated Universe</h3>
+            <p>
+              Configured ticker set spanning United States (AAPL, MSFT, NVDA, JPM), United Kingdom (AZN.L, SHEL.L, HSBA.L), Europe (ASML.AS, SAP.DE, NESN.SW), and Australia (CBA.AX, BHP.AX, CSL.AX).
             </p>
           </article>
         </div>
@@ -256,26 +250,30 @@
         <div class="metric-intro">
           <span>DATA VIEW</span>
           <p>
-            Multiple models trained and evaluated on the same chronological
-            splits using identical feature sets and baselines.
+            Multiple model families trained and evaluated on the same chronological splits using identical feature sets, baselines, and a configurable 1-, 3-, or 5-trading-day horizon.
           </p>
         </div>
 
         <div class="metrics-grid">
           <div class="metric-card">
             <span class="metric-label">FORECAST MODELS</span>
-            <strong class="data-value" data-count="10">0</strong>
-            <small>baselines · tree · sequence</small>
+            <strong class="data-value" data-count="12">0</strong>
+            <small>baselines · tree · sequence · prophet</small>
           </div>
           <div class="metric-card">
             <span class="metric-label">DASHBOARD TABS</span>
-            <strong>7</strong>
-            <small>overview · data · models · neural · metrics · forecast · portfolio</small>
+            <strong>6</strong>
+            <small>overview · models & eval · ai forecast · portfolio · research · scenario lab</small>
           </div>
           <div class="metric-card">
             <span class="metric-label">VALIDATION</span>
             <strong>Chronological</strong>
-            <small>holdout · walk-forward ready</small>
+            <small>holdout · walk-forward · expanding window</small>
+          </div>
+          <div class="metric-card">
+            <span class="metric-label">REGIONS</span>
+            <strong>4</strong>
+            <small>US · UK · Europe · Australia</small>
           </div>
         </div>
       </div>
@@ -288,7 +286,7 @@
         <div>
           <span class="section-label">APPROACH</span>
           <h2 class="section-title">
-            From raw prices to comparable model forecasts.
+            From raw prices to comparable model forecasts with uncertainty and risk context.
           </h2>
         </div>
       </div>
@@ -298,44 +296,60 @@
           <span class="architecture-index">01</span>
           <i class="fa-solid fa-database"></i>
           <h3>Market Data</h3>
-          <p>Historical OHLCV and engineered technical features.</p>
+          <p>Yahoo Finance quotes and daily OHLCV via yfinance; data quality reporting.</p>
         </div>
         <div class="architecture-connector"><span></span></div>
         <div class="architecture-node">
           <span class="architecture-index">02</span>
-          <i class="fa-solid fa-brain"></i>
-          <h3>Multiple Models</h3>
-          <p>XGBoost, LightGBM, Random Forest, Prophet, LSTM, GRU and baselines.</p>
+          <i class="fa-solid fa-gears"></i>
+          <h3>Feature Engineering</h3>
+          <p>Returns, lags, moving averages, volatility, momentum, candle shape, volume — leakage-free.</p>
         </div>
         <div class="architecture-connector"><span></span></div>
         <div class="architecture-node">
           <span class="architecture-index">03</span>
-          <i class="fa-solid fa-scale-balanced"></i>
-          <h3>Chronological Eval</h3>
-          <p>Train-test splits and metrics that respect time order.</p>
+          <i class="fa-solid fa-brain"></i>
+          <h3>Model Families</h3>
+          <p>Naive baselines, Random Forest, Extra Trees, HistGradientBoosting, XGBoost, LightGBM, Prophet, LSTM, GRU.</p>
         </div>
         <div class="architecture-connector"><span></span></div>
         <div class="architecture-node">
           <span class="architecture-index">04</span>
+          <i class="fa-solid fa-scale-balanced"></i>
+          <h3>Chronological Evaluation</h3>
+          <p>Ordered train/test split with horizon gap; optional walk-forward; MAE, RMSE, directional accuracy.</p>
+        </div>
+        <div class="architecture-connector"><span></span></div>
+        <div class="architecture-node">
+          <span class="architecture-index">05</span>
           <i class="fa-solid fa-chart-simple"></i>
-          <h3>Dashboard</h3>
-          <p>Seven-tab dashboard brings data, model experiments, neural networks, forecasts, and portfolio together.</p>
+          <h3>Six-Tab Dashboard</h3>
+          <p>Overview · Models & Evaluation · AI Forecast · Portfolio · Research · Scenario Lab.</p>
         </div>
       </div>
 
       <div class="pipeline reveal">
         <div class="pipeline-line"></div>
         <div class="pipeline-step">
-          <span>INPUT</span><strong>PRICES</strong>
+          <span>FETCH</span><strong>OHLCV</strong>
         </div>
         <div class="pipeline-step">
-          <span>FEATURES</span><strong>NO LEAKAGE</strong>
+          <span>CLEAN</span><strong>QUALITY</strong>
         </div>
         <div class="pipeline-step">
-          <span>TRAIN</span><strong>10+ MODELS</strong>
+          <span>ENGINEER</span><strong>FEATURES</strong>
         </div>
         <div class="pipeline-step">
-          <span>EVALUATE</span><strong>CHRONOLOGICAL</strong>
+          <span>TARGET</span><strong>HORIZON</strong>
+        </div>
+        <div class="pipeline-step">
+          <span>SPLIT</span><strong>CHRONO</strong>
+        </div>
+        <div class="pipeline-step">
+          <span>TRAIN</span><strong>12 MODELS</strong>
+        </div>
+        <div class="pipeline-step">
+          <span>EVALUATE</span><strong>FAIR</strong>
         </div>
         <div class="pipeline-step">
           <span>VIEW</span><strong>DASHBOARD</strong>
@@ -348,8 +362,7 @@
           <i class="fa-solid fa-code"></i>
           <h3>Model Diversity</h3>
           <p>
-            Baselines, tree-based models, gradient boosting and recurrent
-            networks are evaluated side-by-side under identical conditions.
+            Baselines, six tree-based/gradient-boosting/structural regressors, and two sequence models evaluated side-by-side under identical conditions and feature sets.
           </p>
         </article>
         <article class="engineering-card reveal">
@@ -357,31 +370,52 @@
           <i class="fa-solid fa-layer-group"></i>
           <h3>Leakage-Free Design</h3>
           <p>
-            All features are constructed using only past information. Targets
-            are shifted so no future data enters the training process.
+            All features use only past information. Targets shifted forward by horizon. Train/test gap prevents label overlap. Walk-forward validation available.
           </p>
         </article>
         <article class="engineering-card reveal">
           <span>03</span>
           <i class="fa-solid fa-chart-line"></i>
-          <h3>Interactive Dashboard</h3>
+          <h3>Uncertainty & Risk</h3>
           <p>
-            A seven-tab Streamlit application lets users inspect data quality,
-            technical features, model performance, neural-network forecasts, and
-            a multi-ticker portfolio view.
+            Split-conformal prediction intervals on AI Forecast. Backtesting with costs, slippage, stop-loss. Portfolio risk: Sharpe, max drawdown, VaR.
+          </p>
+        </article>
+        <article class="engineering-card reveal">
+          <span>04</span>
+          <i class="fa-solid fa-magnifying-glass-chart"></i>
+          <h3>Explainability & Tuning</h3>
+          <p>
+            Permutation importance (always) and optional SHAP for global/local attributions. RandomizedSearchCV over time-series folds. JSONL experiment registry.
+          </p>
+        </article>
+        <article class="engineering-card reveal">
+          <span>05</span>
+          <i class="fa-solid fa-dice"></i>
+          <h3>Scenario Lab</h3>
+          <p>
+            Monte Carlo fan charts, first-passage target/stop probabilities, volatility regime maps, and interactive shock what-if recovery analysis.
+          </p>
+        </article>
+        <article class="engineering-card reveal">
+          <span>06</span>
+          <i class="fa-solid fa-database"></i>
+          <h3>Persistence & Caching</h3>
+          <p>
+            Trained classical ML models saved to artifacts/models/ and reused across sessions. Session-state caching of supervised datasets per (ticker, horizon, window).
           </p>
         </article>
       </div>
     </section>
 
-    <!-- 04 — KEY INSIGHTS -->
-    <section class="project-section" id="insights">
+    <!-- 04 — DASHBOARD -->
+    <section class="project-section" id="dashboard">
       <div class="section-header reveal">
         <div class="section-number">04</div>
         <div>
-          <span class="section-label">KEY INSIGHTS</span>
+          <span class="section-label">DASHBOARD</span>
           <h2 class="section-title">
-            What disciplined model comparison reveals.
+            Six focused tabs from data inspection to scenario analysis.
           </h2>
         </div>
       </div>
@@ -399,12 +433,75 @@
 
       <div class="evaluation-grid">
         <div class="evaluation-copy reveal">
+          <span class="section-label">TABS</span>
+          <h3>Each tab answers a specific research question.</h3>
+        </div>
+
+        <div class="evaluation-metrics">
+          <div class="evaluation-item reveal">
+            <span>01</span>
+            <strong>OVERVIEW</strong>
+            <p>
+              Latest quote, daily change, volume, day range, exchange, region, data age. Expandable Data & Features section with OHLCV history, quality summary, missing-value handling, and CSV download.
+            </p>
+          </div>
+          <div class="evaluation-item reveal">
+            <span>02</span>
+            <strong>MODELS & EVALUATION</strong>
+            <p>
+              Segmented sub-nav: Classical ML · Neural Networks · Evaluation. Candlestick chart, feature preview, model comparison table, LSTM/GRU training curves, walk-forward validation. Models: baselines, RF, Extra Trees, HistGradientBoosting, XGBoost, LightGBM, Prophet, LSTM, GRU.
+            </p>
+          </div>
+          <div class="evaluation-item reveal">
+            <span>03</span>
+            <strong>AI FORECAST</strong>
+            <p>
+              Holdout metrics for selected model, calibrated split-conformal prediction interval on chart, illustrative horizon return and implied price. Trained classical ML models persisted to artifacts/models/ and reused across sessions.
+            </p>
+          </div>
+          <div class="evaluation-item reveal">
+            <span>04</span>
+            <strong>PORTFOLIO</strong>
+            <p>
+              Multi-ticker correlation matrix, normalized equal-weight performance, equal-weight portfolio risk summary (mean return, Sharpe, max drawdown, VaR), and per-ticker fundamentals (market cap, P/E, dividend yield, beta, 52-week range).
+            </p>
+          </div>
+          <div class="evaluation-item reveal">
+            <span>05</span>
+            <strong>RESEARCH</strong>
+            <p>
+              Four sub-tabs: Explainability (permutation importance + optional SHAP), Hyperparameter Tuning (RandomizedSearchCV over time-series CV), Backtest (signals → equity curve, costs, slippage, stop-loss, stride mode), Experiments Registry (browsable JSONL runs).
+            </p>
+          </div>
+          <div class="evaluation-item reveal">
+            <span>06</span>
+            <strong>SCENARIO LAB</strong>
+            <p>
+              Monte Carlo fan chart from historical return distribution or GBM fit. First-passage probability for target/stop levels. Volatility regime map (rolling quantile labels). Interactive shock what-if with historical recovery time estimates.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 05 — KEY INSIGHTS -->
+    <section class="project-section" id="insights">
+      <div class="section-header reveal">
+        <div class="section-number">05</div>
+        <div>
+          <span class="section-label">KEY INSIGHTS</span>
+          <h2 class="section-title">
+            What disciplined multi-model comparison with uncertainty reveals.
+          </h2>
+        </div>
+      </div>
+
+      <div class="evaluation-grid">
+        <div class="evaluation-copy reveal">
           <span class="section-label">RESULTS</span>
           <h3>Complexity does not automatically win.</h3>
           <p>
-            When models are evaluated fairly against strong baselines using
-            chronological splits, the advantage of more sophisticated algorithms
-            is often smaller than expected.
+            When models are evaluated fairly against strong baselines using chronological splits with a horizon gap, the advantage of more sophisticated algorithms is often smaller than expected. Prediction intervals quantify uncertainty; backtesting adds execution realism; scenario analysis maps descriptive possibilities.
           </p>
         </div>
 
@@ -413,55 +510,56 @@
             <span>01</span>
             <strong>MULTI-MODEL COVERAGE</strong>
             <p>
-              Classical, gradient-boosting and recurrent models run on the same
-              feature set and time splits.
+              Baselines, six classical ML estimators (including Prophet), and two sequence models run on the same feature set and time splits with identical preprocessing.
             </p>
           </div>
           <div class="evaluation-item reveal">
             <span>02</span>
             <strong>STRONG BASELINES</strong>
             <p>
-              Naïve last-close and last-return baselines provide a clear
-              reference point for measuring real improvement.
+              NaiveLastClose (zero return) and NaiveLastReturn (repeat last observed return) provide clear reference points for measuring real improvement on the selected horizon.
             </p>
           </div>
           <div class="evaluation-item reveal">
             <span>03</span>
-            <strong>CHRONOLOGICAL VALIDATION</strong>
+            <strong>UNCERTAINTY QUANTIFICATION</strong>
             <p>
-              All evaluation respects time order. Walk-forward testing is
-              supported for more robust assessment.
+              Split-conformal prediction intervals calibrated on the chronological holdout display a band around the point forecast with empirical coverage reporting.
             </p>
           </div>
           <div class="evaluation-item reveal">
             <span>04</span>
-            <strong>CLEAR METRICS</strong>
+            <strong>EXECUTION REALISM</strong>
             <p>
-              MAE, RMSE and Directional Accuracy are reported consistently
-              across every model.
+              Backtest engine applies transaction costs (bps), slippage, position sizing, and optional stop-loss. Non-overlapping stride mode reduces horizon overlap approximation.
             </p>
           </div>
           <div class="evaluation-item reveal">
             <span>05</span>
-            <strong>SEVEN-TAB DASHBOARD</strong>
+            <strong>EXPLAINABILITY & TUNING</strong>
             <p>
-              Overview, Raw Data, Time Series + ML, Neural Networks, Performance
-              Metrics, AI Forecast, and Portfolio — each reachable from the
-              shared sidebar.
+              Permutation importance always available; SHAP optional. RandomizedSearchCV over time-series folds. Append-only JSONL experiment registry for reproducibility.
+            </p>
+          </div>
+          <div class="evaluation-item reveal">
+            <span>06</span>
+            <strong>PORTFOLIO & SCENARIO CONTEXT</strong>
+            <p>
+              Multi-ticker correlation, equal-weight risk metrics, and fundamentals. Scenario Lab provides descriptive Monte Carlo, regime, and shock tools — not predictions.
             </p>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- 05 — LIMITATIONS -->
+    <!-- 06 — LIMITATIONS -->
     <section class="project-section" id="limitations">
       <div class="section-header reveal">
-        <div class="section-number">05</div>
+        <div class="section-number">06</div>
         <div>
           <span class="section-label">LIMITATIONS</span>
           <h2 class="section-title">
-            Where forecasting systems remain constrained.
+            Where the forecasting system remains constrained.
           </h2>
         </div>
       </div>
@@ -469,34 +567,58 @@
       <div class="limitations-grid">
         <article class="limitation-card reveal">
           <span>01</span>
-          <h3>Market Regime Shifts</h3>
+          <h3>Upstream Data Dependency</h3>
           <p>
-            Models trained on past regimes can degrade when volatility,
-            correlation structure or liquidity conditions change abruptly.
+            Market data fetched via yfinance from Yahoo Finance. Availability, coverage, timestamps, adjustment behavior, and delays are externally controlled. Responses can be incomplete, revised, or temporarily unavailable.
           </p>
         </article>
         <article class="limitation-card reveal">
           <span>02</span>
-          <h3>Low Signal-to-Noise</h3>
+          <h3>Narrow Input Scope</h3>
           <p>
-            Short-horizon equity returns are inherently noisy. Even well-built
-            models often achieve only modest directional accuracy.
+            Models use only OHLCV-derived technical features and a direct cumulative return target. No fundamentals, macro variables, order-book data, or news sentiment in the forecast models (sentiment helpers removed from current dashboard).
           </p>
         </article>
         <article class="limitation-card reveal">
           <span>03</span>
-          <h3>Data Constraints</h3>
+          <h3>Horizon Estimate ≠ Daily Path</h3>
           <p>
-            Yahoo Finance data contains delays, gaps and occasional
-            corporate-action artefacts, especially for non-US listings.
+            The 1/3/5-day horizon estimates cumulative close-to-close return. The AI Forecast screen does not recursively generate a daily prediction path. Selecting 3 or 5 days does not produce a validated multi-day forecast sequence.
           </p>
         </article>
         <article class="limitation-card reveal">
           <span>04</span>
-          <h3>No Guarantee of Alpha</h3>
+          <h3>Prediction Intervals Are Approximate</h3>
           <p>
-            Better forecast metrics do not automatically translate into
-            profitable trading after costs, slippage and risk management.
+            Split-conformal bands are finite-sample approximate and can degrade under distribution shift, regime change, or non-exchangeable data. A band on a chart is not a calibrated confidence statement about the future.
+          </p>
+        </article>
+        <article class="limitation-card reveal">
+          <span>05</span>
+          <h3>Backtest Is Simulation, Not Trading</h3>
+          <p>
+            Historical signal simulation with costs, slippage, and stop-loss. Overlapping-horizon treatment is an approximation (stride mode reduces this). Not live paper trading, not a profitability guarantee.
+          </p>
+        </article>
+        <article class="limitation-card reveal">
+          <span>06</span>
+          <h3>Scenario Lab Is Descriptive</h3>
+          <p>
+            Monte Carlo resamples historical returns; cannot anticipate regime change, news, or structural breaks. First-passage probabilities derived from simulated paths. Volatility regimes are descriptive rolling quantiles, not predictive. Shock recovery times estimated from historical analogues.
+          </p>
+        </article>
+        <article class="limitation-card reveal">
+          <span>07</span>
+          <h3>Model Persistence Is a Cache</h3>
+          <p>
+            Trained models saved to artifacts/models/ via joblib. No versioning, lineage, drift monitoring, or production governance. Retrain when observation window or settings change.
+          </p>
+        </article>
+        <article class="limitation-card reveal">
+          <span>08</span>
+          <h3>No Investment Guidance</h3>
+          <p>
+            Forecasts may be inaccurate, stale, or misleading. This is an educational research system, not a trading bot or financial advice. Do your own research and consult a qualified professional where appropriate.
           </p>
         </article>
       </div>
@@ -504,16 +626,15 @@
       <div class="story-highlight reveal">
         <span class="highlight-mark">IMPORTANT</span>
         <p>
-          This platform is an educational and research system. It is not a
-          trading bot and does not constitute financial advice.
+          This platform is an educational and research system. It is not a trading bot and does not constitute financial advice.
         </p>
       </div>
     </section>
 
-    <!-- 06 — NEXT STEPS -->
+    <!-- 07 — NEXT STEPS -->
     <section class="project-section" id="future">
       <div class="section-header reveal">
-        <div class="section-number">06</div>
+        <div class="section-number">07</div>
         <div>
           <span class="section-label">NEXT STEPS</span>
           <h2 class="section-title">Where the forecasting stack can evolve.</h2>
@@ -527,8 +648,7 @@
             <span>REGIME AWARENESS</span>
             <h3>Detect and adapt to market regimes.</h3>
             <p>
-              Introduce regime detection so model selection and feature sets can
-              shift when volatility or correlation structure changes.
+              Introduce regime detection so model selection and feature sets can shift when volatility or correlation structure changes. Move from descriptive volatility regimes to predictive regime models.
             </p>
           </div>
         </div>
@@ -538,30 +658,47 @@
             <span>RICHER FEATURES</span>
             <h3>Alternative data and cross-sectional signals.</h3>
             <p>
-              Explore additional technical, fundamental and cross-sectional
-              features while maintaining strict leakage control.
+              Explore additional technical, fundamental, and cross-sectional features while maintaining strict leakage control. Incorporate fundamentals as model inputs, not just Portfolio display.
             </p>
           </div>
         </div>
         <div class="roadmap-item reveal">
           <div class="roadmap-index">03</div>
           <div>
-            <span>PORTFOLIO LAYER</span>
-            <h3>From single-asset to multi-asset views.</h3>
+            <span>RECURSIVE FORECASTING</span>
+            <h3>Validated multi-step prediction paths.</h3>
             <p>
-              Extend the evaluation framework toward ranking and simple
-              portfolio construction logic across the universe.
+              Implement recursive or direct multi-horizon forecasting for the 3/5-day selections so the AI Forecast screen produces a genuine daily path with calibrated intervals at each step.
             </p>
           </div>
         </div>
         <div class="roadmap-item reveal">
           <div class="roadmap-index">04</div>
           <div>
+            <span>PORTFOLIO OPTIMIZATION</span>
+            <h3>From equal-weight to constructed portfolios.</h3>
+            <p>
+              Extend the evaluation framework toward ranking, position sizing, and simple portfolio construction logic across the universe with risk constraints.
+            </p>
+          </div>
+        </div>
+        <div class="roadmap-item reveal">
+          <div class="roadmap-index">05</div>
+          <div>
             <span>LIVE MONITORING</span>
             <h3>Paper-trading and ongoing tracking.</h3>
             <p>
-              Connect the forecasting pipeline to a paper-trading environment so
-              model behaviour can be monitored over time.
+              Connect the forecasting pipeline to a paper-trading environment so model behaviour can be monitored over time with drift detection and performance attribution.
+            </p>
+          </div>
+        </div>
+        <div class="roadmap-item reveal">
+          <div class="roadmap-index">06</div>
+          <div>
+            <span>PRODUCTION HARDENING</span>
+            <h3>Authentication, caching, deployment.</h3>
+            <p>
+              Add authentication, persistent caching, model versioning, experiment tracking with MLflow or similar, and containerized deployment for multi-user access.
             </p>
           </div>
         </div>
@@ -573,14 +710,10 @@
       <div class="takeaways-content reveal">
         <span class="section-label">FINAL SIGNAL</span>
         <h2>
-          The project started with individual models. It became an exercise in
-          honest, time-aware evaluation.
+          The project started with individual models. It became an exercise in honest, time-aware evaluation with uncertainty, execution realism, and scenario context.
         </h2>
         <p>
-          Running multiple model families under identical chronological
-          conditions, against strong baselines, and with leakage-free features
-          produces clearer insight than chasing the single highest back-test
-          score.
+          Running multiple model families under identical chronological conditions, against strong baselines, with leakage-free features, prediction intervals, backtesting, explainability, and scenario analysis produces clearer insight than chasing the single highest back-test score.
         </p>
       </div>
 
@@ -589,25 +722,43 @@
           <span>01</span>
           <strong>DIVERSITY</strong>
           <p>
-            Different model families capture different structures in price data.
+            Different model families capture different structures in price data. Compare them fairly.
           </p>
         </div>
         <div class="takeaway-card reveal">
           <span>02</span>
           <strong>DISCIPLINE</strong>
           <p>
-            Chronological validation and strong baselines keep claims honest.
+            Chronological validation, horizon gaps, and strong baselines keep claims honest.
           </p>
         </div>
         <div class="takeaway-card reveal">
           <span>03</span>
-          <strong>TRANSPARENCY</strong>
-          <p>An interactive dashboard makes model behaviour inspectable.</p>
+          <strong>UNCERTAINTY</strong>
+          <p>
+            Conformal intervals, backtest costs, and descriptive scenarios make uncertainty visible.
+          </p>
         </div>
         <div class="takeaway-card reveal">
           <span>04</span>
+          <strong>TRANSPARENCY</strong>
+          <p>
+            An interactive dashboard makes model behaviour, feature importance, and experiments inspectable.
+          </p>
+        </div>
+        <div class="takeaway-card reveal">
+          <span>05</span>
+          <strong>REPRODUCIBILITY</strong>
+          <p>
+            Persisted models, cached datasets, JSONL registry, and seeded configuration support re-running.
+          </p>
+        </div>
+        <div class="takeaway-card reveal">
+          <span>06</span>
           <strong>ITERATION</strong>
-          <p>The stack is designed to absorb better models and richer data.</p>
+          <p>
+            The modular stack is designed to absorb better models, richer data, and deeper evaluation.
+          </p>
         </div>
       </div>
     </section>
@@ -617,7 +768,7 @@
       <div class="resources-heading">
         <span class="section-label">PROJECT RESOURCES</span>
         <h2>Explore the platform.</h2>
-        <p>Source code and implementation.</p>
+        <p>Source code, live demo, and documentation.</p>
       </div>
 
       <div class="project-links">
@@ -637,16 +788,72 @@
 
         <a
           class="project-link"
-          href="https://github.com/ArshiBansal/Stock_Market_Analysis"
+          href="https://stockmarketanalysis-ljamupzbn5isxz5tnngeis.streamlit.app/"
           target="_blank"
           rel="noopener noreferrer"
         >
           <span class="project-link-index">02</span>
           <span class="project-link-content">
-            <small>PROJECT</small>
-            <strong>Zephyr — Stock Market Analysis</strong>
+            <small>LIVE DEMO</small>
+            <strong>Zephyr Dashboard on Streamlit Cloud</strong>
           </span>
           <i class="fa-solid fa-arrow-up-right-from-square"></i>
+        </a>
+
+        <a
+          class="project-link"
+          href="https://github.com/ArshiBansal/Stock_Market_Analysis/blob/main/ARCHITECTURE.md"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          <span class="project-link-index">03</span>
+          <span class="project-link-content">
+            <small>ARCHITECTURE</small>
+            <strong>System Design & Component Map</strong>
+          </span>
+          <i class="fa-solid fa-sitemap"></i>
+        </a>
+
+        <a
+          class="project-link"
+          href="https://github.com/ArshiBansal/Stock_Market_Analysis/blob/main/METHODOLOGY.md"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          <span class="project-link-index">04</span>
+          <span class="project-link-content">
+            <small>METHODOLOGY</small>
+            <strong>Data → Features → Evaluation → Forecast</strong>
+          </span>
+          <i class="fa-solid fa-route"></i>
+        </a>
+
+        <a
+          class="project-link"
+          href="https://github.com/ArshiBansal/Stock_Market_Analysis/blob/main/LIMITATIONS.md"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          <span class="project-link-index">05</span>
+          <span class="project-link-content">
+            <small>LIMITATIONS</small>
+            <strong>Field Notes & Boundaries</strong>
+          </span>
+          <i class="fa-solid fa-triangle-exclamation"></i>
+        </a>
+
+        <a
+          class="project-link"
+          href="https://github.com/ArshiBansal/Stock_Market_Analysis/blob/main/CHANGELOG.md"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          <span class="project-link-index">06</span>
+          <span class="project-link-content">
+            <small>CHANGELOG</small>
+            <strong>v3 → v4 Feature Evolution</strong>
+          </span>
+          <i class="fa-solid fa-clock-rotate-left"></i>
         </a>
       </div>
     </section>
