@@ -957,6 +957,10 @@ a:focus-visible {
   gap: 18px;
 }
 
+.engineering-grid--spaced {
+  margin-top: 80px;
+}
+
 .engineering-card {
   min-height: 300px;
   padding: 30px;

@@ -104,7 +104,6 @@ function initCertificatePagination() {
   const status = $(".certificate-page-status");
   if (!previousButton || !nextButton || !status) return;
 
-  const pageSizeQuery = window.matchMedia("(max-width: 768px)");
   const mobileQuery = window.matchMedia("(max-width: 768px)");
 
   function getPageSize() {
@@ -160,10 +159,10 @@ function initCertificatePagination() {
     renderPage();
   }
 
-  if (pageSizeQuery.addEventListener) {
-    pageSizeQuery.addEventListener("change", updatePageSize);
+  if (mobileQuery.addEventListener) {
+    mobileQuery.addEventListener("change", updatePageSize);
   } else {
-    pageSizeQuery.addListener(updatePageSize);
+    mobileQuery.addListener(updatePageSize);
   }
 
   renderPage();
