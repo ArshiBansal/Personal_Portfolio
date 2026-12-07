@@ -1,7 +1,8 @@
 /*  ROOT */
 :root {
-  --font-body: "Manrope", sans-serif;
-  --font-heading: "DM Serif Display", serif;
+  --font-body: "Inter", sans-serif;
+  --font-heading: "Space Grotesk", sans-serif;
+  --font-mono: "IBM Plex Mono", monospace;
   --ink: #111111;
   --muted: #6b6b6b;
   --soft: #8a8a8a;
@@ -755,6 +756,7 @@ a:focus-visible {
 }
 
 .metric-label {
+  font-family: var(--font-mono);
   display: block;
   color: #777;
   font-size: 8px;
