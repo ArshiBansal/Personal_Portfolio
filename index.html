@@ -32,6 +32,12 @@
       property="og:image"
       content="https://arshibansal.github.io/Personal_Portfolio/assets/profile.jpg"
     />
+    <meta
+      property="og:image:alt"
+      content="Portrait of Arshi Bansal"
+    />
+    <meta property="og:locale" content="en_US" />
+    <meta property="og:site_name" content="Arshi Bansal Portfolio" />
     <meta name="twitter:card" content="summary_large_image" />
     <meta
       name="twitter:title"
@@ -40,6 +46,14 @@
     <meta
       name="twitter:description"
       content="Applied projects in machine learning, fraud detection, phishing analysis, equity forecasting, financial NLP, and cybersecurity analytics."
+    />
+    <meta
+      name="twitter:image"
+      content="https://arshibansal.github.io/Personal_Portfolio/assets/profile.jpg"
+    />
+    <meta
+      name="twitter:image:alt"
+      content="Portrait of Arshi Bansal"
     />
 
     <title>Arshi Bansal | Machine Learning &amp; Data Science Portfolio</title>
@@ -199,6 +213,7 @@
         <a
           href="https://www.linkedin.com/in/arshibansal97/"
           target="_blank"
+          rel="noopener noreferrer"
           aria-label="LinkedIn"
         >
           <i class="fa-brands fa-linkedin"></i>
@@ -207,6 +222,7 @@
         <a
           href="https://github.com/ArshiBansal"
           target="_blank"
+          rel="noopener noreferrer"
           aria-label="GitHub"
         >
           <i class="fa-brands fa-github"></i>
@@ -225,6 +241,7 @@
         <a
           href="https://mail.google.com/mail/?view=cm&to=arshi122022@gmail.com"
           target="_blank"
+          rel="noopener noreferrer"
           aria-label="Email Arshi"
         >
           <i class="fa-regular fa-envelope"></i>
@@ -252,17 +269,17 @@
             <p class="hero-desc">
               I build systems that turn noisy, incomplete data into decisions
               people can actually trust. My work sits at the intersection of
-              machine learning, data engineering, and careful validation — the
-              unglamorous parts that decide whether a model survives contact
-              with reality.
+              machine learning, data engineering, and validation methods such
+              as chronological holdouts, leakage checks, and cost-aware
+              thresholds.
             </p>
 
             <p class="hero-desc">
               Most days you’ll find me in Python and SQL, designing pipelines,
-              stress-testing assumptions, and making sure the numbers mean what
-              they claim to mean. I’m particularly interested in applied AI,
-              reliable data infrastructure, and tools that remain useful long
-              after the demo is over.
+              checking train/test leakage, comparing model baselines, and
+              documenting false-positive and false-negative tradeoffs. I’m
+              particularly interested in applied AI, reliable data
+              infrastructure, and tools that remain useful after the demo.
             </p>
 
             <div class="hero-buttons">
@@ -280,6 +297,7 @@
                 href="https://mail.google.com/mail/?view=cm&to=arshi122022@gmail.com"
                 class="btn-main"
                 target="_blank"
+                rel="noopener noreferrer"
               >
                 <i class="fas fa-location-arrow"></i>
                 Contact
@@ -312,19 +330,17 @@
             <p class="about-text">
               I treat every dataset like a slightly unreliable witness. The
               first story it tells is rarely the full one, so I spend a lot of
-              time pressure-testing assumptions, looking for leakage, and asking
-              what the model would do if the world shifted just a little.
-              Clarity matters more to me than cleverness; a result that can’t be
-              explained or defended is only half finished.
+              time comparing baselines, checking temporal splits for leakage,
+              reviewing false-positive and false-negative tradeoffs, and testing
+              how results change under different assumptions.
             </p>
 
             <p class="about-text">
               That same skepticism shows up in how I work. I prefer baselines
               before complexity, cost-aware thresholds over vanity metrics, and
-              honest limitation sections over polished victory laps. The goal is
-              not to look impressive — it’s to leave behind systems and analyses
-              that still make sense when someone else has to maintain or
-              challenge them six months later.
+              documented limitations over polished victory laps. I show the
+              splits, metrics, thresholds, and failure cases so another person
+              can reproduce or challenge the result.
             </p>
           </div>
 
@@ -415,14 +431,12 @@
               <div class="tech-tags">
                 <span>Python</span>
                 <span>Pandas</span>
-                <span>NumPy</span>
                 <span>PySpark</span>
                 <span>Scikit-learn</span>
                 <span>LightGBM</span>
                 <span>CatBoost</span>
                 <span>Streamlit</span>
-                <span>Plotly</span>
-                <span>Parquet</span>
+                <span>HMM</span>
               </div>
             </div>
 
@@ -439,6 +453,7 @@
               <a
                 href="https://github.com/ArshiBansal/Crypto_TimeSeries_Analysis"
                 target="_blank"
+                rel="noopener noreferrer"
                 class="repo-btn"
                 title="View GitHub Repository"
               >
@@ -520,10 +535,8 @@
                 <span>Python</span>
                 <span>Scikit-learn</span>
                 <span>XGBoost</span>
-                <span>LightGBM</span>
                 <span>imbalanced-learn</span>
                 <span>SHAP</span>
-                <span>Pandas</span>
                 <span>Jupyter</span>
               </div>
             </div>
@@ -541,6 +554,7 @@
               <a
                 href="https://github.com/ArshiBansal/credit_card_fraud_detection"
                 target="_blank"
+                rel="noopener noreferrer"
                 class="repo-btn"
                 title="View GitHub Repository"
               >
@@ -623,7 +637,6 @@
                 <span>XGBoost</span>
                 <span>Hugging Face</span>
                 <span>BeautifulSoup</span>
-                <span>PyMongo</span>
               </div>
             </div>
 
@@ -640,6 +653,7 @@
               <a
                 href="https://github.com/ArshiBansal/URL_Threat_Analyzer"
                 target="_blank"
+                rel="noopener noreferrer"
                 class="repo-btn"
                 title="View GitHub Repository"
               >
@@ -716,13 +730,11 @@
               <div class="tech-tags">
                 <span>Python</span>
                 <span>Streamlit</span>
-                <span>Plotly</span>
                 <span>scikit-learn</span>
                 <span>TensorFlow</span>
                 <span>XGBoost</span>
                 <span>LightGBM</span>
-                <span>Prophet</span>
-                <span>yfinance</span>
+                <span>SHAP</span>
               </div>
             </div>
 
@@ -739,6 +751,7 @@
               <a
                 href="https://github.com/ArshiBansal/Stock_Market_Analysis"
                 target="_blank"
+                rel="noopener noreferrer"
                 class="repo-btn"
                 title="View GitHub Repository"
               >
@@ -749,6 +762,7 @@
               <a
                 href="https://stockmarketanalysis-ljamupzbn5isxz5tnngeis.streamlit.app/"
                 target="_blank"
+                rel="noopener noreferrer"
                 class="repo-btn"
                 title="Live Demo"
               >
@@ -824,9 +838,6 @@
                 <span>Streamlit</span>
                 <span>VADER</span>
                 <span>spaCy</span>
-                <span>rapidfuzz</span>
-                <span>BeautifulSoup</span>
-                <span>Requests</span>
                 <span>RSS / Atom</span>
               </div>
             </div>
@@ -844,6 +855,7 @@
               <a
                 href="https://github.com/ArshiBansal/NEWS_SENTIMENTS_ANALYSER"
                 target="_blank"
+                rel="noopener noreferrer"
                 class="repo-btn"
                 title="View GitHub Repository"
               >
@@ -1043,6 +1055,7 @@
         <a
           href="https://leetcode.com/u/arshi_bansal/"
           target="_blank"
+          rel="noopener noreferrer"
           aria-label="LeetCode profile"
         >
           <i class="fa-solid fa-code"></i>
@@ -1051,6 +1064,7 @@
         <a
           href="https://www.hackerrank.com/profile/arshi_bansal"
           target="_blank"
+          rel="noopener noreferrer"
           aria-label="HackerRank profile"
         >
           <i class="fa-brands fa-hackerrank"></i>
@@ -1059,6 +1073,7 @@
         <a
           href="https://www.hackerearth.com/@Ars_hia/"
           target="_blank"
+          rel="noopener noreferrer"
           aria-label="HackerEarth profile"
         >
           <i class="fa-solid fa-laptop-code"></i>
@@ -1353,6 +1368,7 @@
           <a
             href="https://mail.google.com/mail/?view=cm&to=arshi122022@gmail.com"
             target="_blank"
+            rel="noopener noreferrer"
             class="contact-item"
           >
             <span class="contact-number">01</span>
@@ -1376,6 +1392,7 @@
           <a
             href="https://www.linkedin.com/in/arshibansal97/"
             target="_blank"
+            rel="noopener noreferrer"
             class="contact-item"
           >
             <span class="contact-number">02</span>
@@ -1399,6 +1416,7 @@
           <a
             href="https://github.com/ArshiBansal"
             target="_blank"
+            rel="noopener noreferrer"
             class="contact-item"
           >
             <span class="contact-number">03</span>

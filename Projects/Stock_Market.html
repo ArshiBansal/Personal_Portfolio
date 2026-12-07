@@ -26,6 +26,9 @@
       property="og:image"
       content="https://arshibansal.github.io/Personal_Portfolio/assets/project-visuals/equity-forecasting.png"
     />
+    <meta property="og:image:alt" content="Zephyr equity forecasting project preview" />
+    <meta property="og:locale" content="en_US" />
+    <meta property="og:site_name" content="Arshi Bansal Portfolio" />
     <meta
       property="og:description"
       content="Modular Streamlit dashboard for equity forecasting: baselines, tree models, LSTM/GRU, split-conformal intervals, backtesting, SHAP, tuning, experiment registry, portfolio risk, and scenario lab."
@@ -39,6 +42,11 @@
       name="twitter:description"
       content="Modular Streamlit dashboard for equity forecasting: baselines, tree models, LSTM/GRU, split-conformal intervals, backtesting, SHAP, tuning, experiment registry, portfolio risk, and scenario lab."
     />
+    <meta
+      name="twitter:image"
+      content="https://arshibansal.github.io/Personal_Portfolio/assets/project-visuals/equity-forecasting.png"
+    />
+    <meta name="twitter:image:alt" content="Zephyr equity forecasting project preview" />
     <title>Zephyr — Multi-Model Equity Forecasting Platform | Arshi Bansal</title>
 
     <link rel="icon" href="../assets/favicon-normal.png" />
@@ -92,7 +100,7 @@
 
           <h1 class="hero-title reveal">
             Modular experiments.
-            <span>Honest evaluation.</span>
+            <span>Out-of-sample evaluation.</span>
           </h1>
 
           <p class="hero-description reveal">
@@ -154,7 +162,7 @@
         <div>
           <span class="section-label">THE QUESTION</span>
           <h2 class="section-title">
-            Can rigorous, leakage-free comparison reveal whether model complexity improves short-horizon equity forecasts over simple baselines?
+            Do chronological, leakage-free comparisons show whether model complexity improves short-horizon equity forecasts over simple baselines?
           </h2>
         </div>
       </div>
@@ -176,7 +184,7 @@
         <div class="story-highlight reveal">
           <span class="highlight-mark">THESIS</span>
           <p>
-            A transparent, modular, leakage-free multi-model pipeline with prediction intervals, backtesting, and scenario analysis reveals whether model complexity delivers real gains over simple baselines on short-horizon equity returns.
+            A modular pipeline compares RF, XGBoost, LightGBM, Prophet, LSTM, and GRU against naive baselines with chronological splits, split-conformal intervals, and cost-aware backtesting.
           </p>
         </div>
       </div>
@@ -710,7 +718,7 @@
       <div class="takeaways-content reveal">
         <span class="section-label">FINAL SIGNAL</span>
         <h2>
-          The project started with individual models. It became an exercise in honest, time-aware evaluation with uncertainty, execution realism, and scenario context.
+          The project started with individual models. It became a time-aware evaluation of uncertainty, backtesting costs, and scenario assumptions.
         </h2>
         <p>
           Running multiple model families under identical chronological conditions, against strong baselines, with leakage-free features, prediction intervals, backtesting, explainability, and scenario analysis produces clearer insight than chasing the single highest back-test score.
@@ -729,7 +737,7 @@
           <span>02</span>
           <strong>DISCIPLINE</strong>
           <p>
-            Chronological validation, horizon gaps, and strong baselines keep claims honest.
+            Chronological validation, horizon gaps, naive baselines, and out-of-sample MAE/RMSE comparisons distinguish gains from look-ahead or in-sample effects.
           </p>
         </div>
         <div class="takeaway-card reveal">

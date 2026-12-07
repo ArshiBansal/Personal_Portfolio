@@ -24,8 +24,11 @@
     />
     <meta
       property="og:image"
-      content="https://arshibansal.github.io/Personal_Portfolio/assets/profile.jpg"
+      content="https://arshibansal.github.io/Personal_Portfolio/assets/project-visuals/crypto-timeseries.svg"
     />
+    <meta property="og:image:alt" content="Crypto time series forecasting project preview" />
+    <meta property="og:locale" content="en_US" />
+    <meta property="og:site_name" content="Arshi Bansal Portfolio" />
     <meta
       property="og:description"
       content="Historical Bitcoin time series analytics: forecasting, market regimes, anomalies, and change points."
@@ -36,6 +39,11 @@
       name="twitter:description"
       content="Historical Bitcoin time series analytics: forecasting, market regimes, anomalies, and change points."
     />
+    <meta
+      name="twitter:image"
+      content="https://arshibansal.github.io/Personal_Portfolio/assets/project-visuals/crypto-timeseries.svg"
+    />
+    <meta name="twitter:image:alt" content="Crypto time series forecasting project preview" />
     <title>Crypto Time Series Analysis | Arshi Bansal</title>
 
     <link rel="icon" href="../assets/favicon-normal.png" />
@@ -184,9 +192,9 @@
         <div class="story-highlight reveal">
           <span class="highlight-mark">THESIS</span>
           <p>
-            A transparent, leakage-free chronological pipeline reveals whether
-            model complexity delivers real gains over baselines on historical
-            crypto market behavior.
+            A chronological pipeline compares MAE, RMSE, and sMAPE for baseline,
+            tree, and recurrent models using shifted targets and walk-forward
+            splits to test whether added complexity improves forecasts.
           </p>
         </div>
       </div>
@@ -355,7 +363,7 @@
           <h3>Chronological Evaluation</h3>
           <p>
             MAE, RMSE, and sMAPE are reported consistently under time-ordered
-            splits, with walk-forward testing for robust assessment.
+            splits, with walk-forward testing to compare out-of-sample forecasts.
           </p>
         </article>
         <article class="engineering-card reveal">
@@ -569,7 +577,8 @@
         <span class="section-label">FINAL SIGNAL</span>
         <h2>
           The project started with individual models. It became an exercise in
-          honest, time-aware exploration of historical markets.
+          time-aware forecasting, regime detection, anomaly scoring, and
+          change-point analysis.
         </h2>
         <p>
           Running forecasting, regime, anomaly, and change-point analysis under
@@ -584,8 +593,9 @@
           <span>01</span>
           <strong>DISCIPLINE</strong>
           <p>
-            Chronological validation and leakage-free features keep claims
-            honest.
+            Chronological holdouts, shifted targets, walk-forward splits, and
+            reported MAE/RMSE/sMAPE separate out-of-sample results from
+            look-ahead effects.
           </p>
         </div>
         <div class="takeaway-card reveal">
