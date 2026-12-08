@@ -286,6 +286,12 @@ a {
 .hero-title span {
   display: block;
   color: #171717;
+  font-family: var(--font-heading);
+  font-weight: 700;
+  font-style: normal;
+  letter-spacing: -1.5px;
+  -webkit-text-fill-color: #171717;
+  -webkit-text-stroke: 0;
 }
 
 .hero-description {
