@@ -1,7 +1,7 @@
 /*  ROOT */
 :root {
   --font-body: "Inter", sans-serif;
-  --font-heading: "Space Grotesk", sans-serif;
+  --font-heading: "Manrope", sans-serif;
   --font-mono: "IBM Plex Mono", monospace;
   --ink: #111111;
   --muted: #6b6b6b;
@@ -32,6 +32,7 @@ h4,
 h5,
 h6 {
   font-family: var(--font-heading);
+  font-weight: 700;
 }
 
 html {
@@ -288,7 +289,7 @@ a {
   color: #171717;
   font-family: var(--font-heading);
   font-weight: 700;
-  font-style: normal;
+  font-style: italic;
   letter-spacing: -1.5px;
   -webkit-text-fill-color: #171717;
   -webkit-text-stroke: 0;
@@ -567,7 +568,7 @@ a:focus-visible {
   margin: 0;
   font-family: var(--font-heading);
   font-size: clamp(2.25rem, 4vw, 4rem);
-  font-weight: 500;
+  font-weight: 700;
   font-style: normal;
   line-height: 0.98;
   letter-spacing: -0.045em;
@@ -705,7 +706,7 @@ a:focus-visible {
   margin: 25px 0 10px;
   font-family: var(--font-heading);
   font-size: 25px;
-  font-weight: 500;
+  font-weight: 700;
   font-style: normal;
 }
 
@@ -830,7 +831,7 @@ a:focus-visible {
   margin: 0 0 7px;
   font-family: var(--font-heading);
   font-size: 25px;
-  font-weight: 500;
+  font-weight: 700;
   font-style: normal;
 }
 
@@ -1031,7 +1032,7 @@ a:focus-visible {
   margin: 0 0 18px;
   font-family: var(--font-heading);
   font-size: clamp(1.8rem, 3vw, 2.8rem);
-  font-weight: 500;
+  font-weight: 700;
   font-style: normal;
   line-height: 1.15;
 }
@@ -1174,7 +1175,7 @@ a:focus-visible {
   margin: 10px 0;
   font-family: var(--font-heading);
   font-size: 29px;
-  font-weight: 500;
+  font-weight: 700;
   font-style: normal;
 }
 
@@ -1205,7 +1206,7 @@ a:focus-visible {
   margin: 0;
   font-family: var(--font-heading);
   font-size: clamp(3rem, 6vw, 6.8rem);
-  font-weight: 500;
+  font-weight: 700;
   font-style: normal;
   line-height: 0.94;
   letter-spacing: -0.055em;
@@ -1278,7 +1279,7 @@ a:focus-visible {
   margin: 0;
   font-family: var(--font-heading);
   font-size: clamp(2.7rem, 5vw, 5rem);
-  font-weight: 500;
+  font-weight: 700;
   font-style: normal;
   line-height: 0.95;
 }

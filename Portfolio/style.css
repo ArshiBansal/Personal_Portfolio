@@ -18,7 +18,7 @@
   --radius-sm: 12px;
   --bg-text-opacity: 0.09;
   --font-body: "Inter", sans-serif;
-  --font-heading: "Space Grotesk", sans-serif;
+  --font-heading: "Manrope", sans-serif;
   --font-mono: "IBM Plex Mono", monospace;
   --accent: #111111;
   --accent-dark: #333333;
@@ -41,6 +41,7 @@ h4,
 h5,
 h6 {
   font-family: var(--font-heading);
+  font-weight: 700;
 }
 
 html {
@@ -360,6 +361,7 @@ select {
 .typing-text {
   color: var(--accent);
   font-weight: 700;
+  font-style: italic;
   border-right: 2px solid var(--accent);
   padding-right: 4px;
   animation: blink-caret 0.75s step-end infinite;
@@ -897,7 +899,7 @@ select {
 
 .edu-item h4 {
   font-size: 16px;
-  font-weight: 600;
+  font-weight: 700;
   margin: 0 0 4px;
   color: #fafafa;
 }
@@ -1853,8 +1855,8 @@ select {
 .contact-heading h2 em {
   position: relative;
 
-  font-style: normal;
-  font-weight: 400;
+  font-style: italic;
+  font-weight: 700;
 }
 
 .contact-heading h2 em::after {
@@ -2051,7 +2053,7 @@ select {
   margin: 0 0 4px;
 
   font-size: 20px;
-  font-weight: 600;
+  font-weight: 700;
 
   letter-spacing: -0.5px;
 }
@@ -2525,7 +2527,7 @@ select {
   margin: 8px 0 4px;
   font-family: var(--font-heading);
   font-size: clamp(24px, 3vw, 34px);
-  font-weight: 500;
+  font-weight: 700;
 }
 
 .footer-intro p {
