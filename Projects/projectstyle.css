@@ -277,17 +277,15 @@ a {
   margin: 0;
   font-family: var(--font-heading);
   font-size: clamp(4rem, 8vw, 8.8rem);
-  font-weight: 500;
+  font-weight: 700;
   font-style: normal;
-  line-height: 0.88;
-  letter-spacing: -0.065em;
+  line-height: 1;
+  letter-spacing: -0.045em;
 }
 
 .hero-title span {
   display: block;
-  margin-left: 8vw;
-  color: transparent;
-  -webkit-text-stroke: 1px rgba(17, 17, 17, 0.65);
+  color: #171717;
 }
 
 .hero-description {
@@ -1575,9 +1573,6 @@ a:focus-visible {
   }
   .hero-title {
     font-size: clamp(3.4rem, 15vw, 6rem);
-  }
-  .hero-title span {
-    margin-left: 5vw;
   }
   .hero-description {
     margin-left: 5vw;

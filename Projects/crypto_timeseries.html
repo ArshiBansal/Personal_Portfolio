@@ -192,10 +192,10 @@
         <div class="story-highlight reveal">
           <span class="highlight-mark">THESIS</span>
           <p>
-            A chronological pipeline compares MAE, RMSE, and sMAPE for naive,
-            regularized-linear, and tree models using shifted targets and
-            walk-forward splits to test whether added complexity improves
-            forecasts.
+            A chronological pipeline benchmarks persistence and ridge
+            baselines, uses ARIMA as a diagnostic, and evaluates LightGBM and
+            CatBoost with shifted targets and walk-forward checks. MAE and RMSE
+            lead evaluation; sMAPE is diagnostic for near-zero returns.
           </p>
         </div>
       </div>
@@ -311,7 +311,7 @@
           <span class="architecture-index">02</span>
           <i class="fa-solid fa-brain"></i>
           <h3>Forecasting Models</h3>
-          <p>LightGBM and CatBoost replayed over chronological windows.</p>
+          <p>Naive and ridge baselines plus LightGBM and CatBoost forecasts.</p>
         </div>
         <div class="architecture-connector"><span></span></div>
         <div class="architecture-node">
@@ -363,8 +363,9 @@
           <i class="fa-solid fa-layer-group"></i>
           <h3>Chronological Evaluation</h3>
           <p>
-            MAE, RMSE, and sMAPE are reported consistently under time-ordered
-            splits, with walk-forward testing to compare out-of-sample forecasts.
+            MAE and RMSE are primary under time-ordered splits; sMAPE is
+            diagnostic for near-zero returns. Walk-forward checks compare
+            out-of-sample forecasts with a naive baseline.
           </p>
         </article>
         <article class="engineering-card reveal">
@@ -442,8 +443,8 @@
             <span>04</span>
             <strong>CLEAR METRICS</strong>
             <p>
-              MAE, RMSE, and sMAPE are reported consistently across forecasting
-              experiments, interpreted together rather than in isolation.
+              MAE and RMSE are the primary forecast metrics. sMAPE is reported
+              as a diagnostic because returns can be close to zero.
             </p>
           </div>
           <div class="evaluation-item reveal">
@@ -489,10 +490,11 @@
         </article>
         <article class="limitation-card reveal">
           <span>03</span>
-          <h3>Historical Replay Only</h3>
+          <h3>Historical Dashboard Replay</h3>
           <p>
-            Forecasting replays saved models over past windows. It is not a
-            forward forecast, holdout evaluation, or live trading signal.
+            The dashboard replays saved models over historical windows. The
+            notebooks also provide chronological holdout and walk-forward
+            evaluation; neither is a live forecast or trading signal.
           </p>
         </article>
         <article class="limitation-card reveal">

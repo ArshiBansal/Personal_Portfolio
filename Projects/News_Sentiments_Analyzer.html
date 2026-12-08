@@ -213,7 +213,8 @@
       <div class="story-content">
         <div class="story-lead reveal">
           External RSS and Atom sources keep the dashboard current without
-          requiring API keys or a dedicated news database.
+          requiring API keys. An optional local DuckDB/Parquet archive supports
+          historical analysis without an external database service.
         </div>
 
         <div class="data-grid">
@@ -224,9 +225,9 @@
             </div>
             <h3>RSS / Atom Feeds</h3>
             <p>
-              Live headlines from 37+ sources including CoinDesk, CoinTelegraph,
-              Yahoo Finance, Reddit, HackerNews, Bloomberg, Reuters, CNBC,
-              and more form the continuous input stream.
+              37 configured sources span RSS/Atom publishers, Reddit, and
+              Hacker News, including CoinDesk, CoinTelegraph, Yahoo Finance,
+              Bloomberg, Reuters, and CNBC.
             </p>
           </article>
 
@@ -261,8 +262,8 @@
         <div class="metric-intro">
           <span>DATA VIEW</span>
           <p>
-            No external API keys. No persistent database. Just live RSS/Atom
-            feeds processed at runtime with caching and size limits.
+            No API keys are required. Live results are cached for 15 minutes;
+            optional historical analytics use local DuckDB and Parquet.
           </p>
         </div>
 
@@ -363,9 +364,9 @@
           <i class="fa-solid fa-shield-halved"></i>
           <h3>Robust Fetching</h3>
           <p>
-            Size limits, per-source error handling, retry logic, deduplication,
-            feed health tracking and 15-minute caching protect the pipeline
-            from fragile feeds.
+            Size limits, per-source error handling, manual retry controls,
+            deduplication, feed health tracking and 15-minute caching help
+            manage unreliable sources.
           </p>
         </article>
         <article class="engineering-card reveal">
@@ -463,6 +464,15 @@
               support rapid inspection of the news stream.
             </p>
           </div>
+          <div class="evaluation-item reveal">
+            <span>07</span>
+            <strong>OPTIONAL ANALYTICS</strong>
+            <p>
+              Local FinBERT comparison, TF-IDF/NMF topics, historical sentiment
+              trends, anomaly alerts and a DuckDB/Parquet archive extend the
+              core feed dashboard when their optional dependencies are installed.
+            </p>
+          </div>
         </div>
       </div>
     </section>
@@ -506,10 +516,11 @@
         </article>
         <article class="limitation-card reveal">
           <span>04</span>
-          <h3>No Historical Memory</h3>
+          <h3>Optional Local Archive</h3>
           <p>
-            The current version focuses on the live stream and does not yet
-            store sentiment over time for trend analysis.
+            Historical trends require manual archiving and optional local
+            DuckDB dependencies. Local files can be ephemeral in hosted
+            environments unless persistent storage is configured.
           </p>
         </article>
         <article class="limitation-card reveal">
@@ -554,10 +565,11 @@
           <div class="roadmap-index">01</div>
           <div>
             <span>NLP</span>
-            <h3>Domain-specific models.</h3>
+            <h3>Strengthen finance-aware comparison.</h3>
             <p>
-              Evaluate financial language models as a more context-aware
-              alternative to general-purpose VADER scoring.
+              FinBERT comparison is available with locally installed weights;
+              evaluate it on labelled headlines and make its limits clearer
+              alongside the default VADER scores.
             </p>
           </div>
         </div>
@@ -565,10 +577,11 @@
           <div class="roadmap-index">02</div>
           <div>
             <span>HISTORY</span>
-            <h3>Sentiment over time.</h3>
+            <h3>Make historical storage durable.</h3>
             <p>
-              Persist scored headlines so market mood can be tracked across days
-              and weeks instead of only the current snapshot.
+              The optional DuckDB/Parquet archive already supports daily
+              trends; durable storage would preserve that history across
+              hosted-app restarts and redeployments.
             </p>
           </div>
         </div>
@@ -576,10 +589,11 @@
           <div class="roadmap-index">03</div>
           <div>
             <span>ALERTS</span>
-            <h3>Configurable signals.</h3>
+            <h3>Deliver actionable alerting.</h3>
             <p>
-              Add threshold-based alerts, scheduled summaries and richer
-              exportable sentiment reports.
+              The dashboard detects volume anomalies and sentiment shifts;
+              configurable thresholds and scheduled notifications could make
+              those in-app alerts easier to act on.
             </p>
           </div>
         </div>
@@ -650,8 +664,8 @@
           <span>05</span>
           <strong>CONSTRAINTS</strong>
           <p>
-            No API keys and no database forced a clean, self-contained and
-            unit-tested design.
+            The core dashboard needs no API keys; optional analytics and
+            historical archiving require additional local dependencies.
           </p>
         </div>
       </div>

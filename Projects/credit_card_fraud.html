@@ -405,8 +405,9 @@
           <span class="section-label">RESULTS</span>
           <h3>XGBoost with scale_pos_weight as the strongest performer.</h3>
           <p>
-            Metrics describe the saved experiment. They are not a promise of
-            future performance on live traffic.
+            Metrics describe the saved experiment, not live performance. The
+            cost-sensitive notebook selects its threshold using test labels,
+            so the reported minimum test cost is not an unbiased final estimate.
           </p>
         </div>
 
@@ -438,7 +439,8 @@
             <strong>THRESHOLD 0.64</strong>
             <p>
               Minimum-cost operating point under FN cost 150, FP cost 5, TP cost
-              10 (recorded test cost 9,160).
+              10 (recorded test cost 9,160). Selected on the test set; use a
+              separate validation set for an unbiased final evaluation.
             </p>
           </div>
         </div>

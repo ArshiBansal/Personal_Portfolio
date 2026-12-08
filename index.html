@@ -487,9 +487,9 @@
                 <span class="point-num">01</span>
 
                 <p>
-                  A four-stage notebook pipeline audits raw OHLCV data,
-                  engineers chronological features, fits forecasting and regime
-                  models, and exports parquet datasets and model artifacts.
+                  A four-notebook research pipeline audits BTC market data,
+                  engineers past-only features, benchmarks forecasts against
+                  naive and ridge baselines, and exports analysis artifacts.
                 </p>
               </div>
 
@@ -497,9 +497,9 @@
                 <span class="point-num">02</span>
 
                 <p>
-                  LightGBM and CatBoost forecasts are replayed against saved
-                  models over strict chronological train / validation / test
-                  splits, preventing look-ahead leakage.
+                  Naive, ridge, LightGBM, and CatBoost forecasts are evaluated
+                  with chronological holdouts; walk-forward checks provide an
+                  additional baseline comparison without look-ahead leakage.
                 </p>
               </div>
 
@@ -776,7 +776,7 @@
           <div class="project-right">
             <div class="metrics-row">
               <div class="metric">
-                <div class="metric-value">10+</div>
+                <div class="metric-value">10</div>
                 <div class="metric-label">Forecast Models</div>
               </div>
 
@@ -825,7 +825,7 @@
             <div class="project-meta">05 · PYTHON · NLP · STREAMLIT</div>
 
             <h3 class="project-title">
-              News Pulse — Real-Time Crypto & Equity Sentiment Dashboard
+              News Pulse — Multi-Source Market News &amp; Sentiment Dashboard
             </h3>
 
             <p class="project-duration">January 2026 – February 2026</p>
@@ -879,8 +879,8 @@
           <div class="project-right">
             <div class="metrics-row">
               <div class="metric">
-                <div class="metric-value">3 Feeds</div>
-                <div class="metric-label">Live RSS Sources</div>
+                <div class="metric-value">37 Sources</div>
+                <div class="metric-label">RSS, Reddit &amp; Hacker News</div>
               </div>
 
               <div class="metric">
@@ -898,9 +898,9 @@
               <div class="point">
                 <span class="point-num">01</span>
                 <p>
-                  Aggregates live RSS/Atom feeds from CoinDesk, CoinTelegraph,
-                  and Yahoo Finance with automatic category classification,
-                  deduplication, and VADER sentiment scoring.
+                  Aggregates 37 configured RSS, Reddit, and Hacker News
+                  sources with category classification, fuzzy deduplication,
+                  and VADER sentiment scoring.
                 </p>
               </div>
 
